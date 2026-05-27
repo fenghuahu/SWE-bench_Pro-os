@@ -1,0 +1,28 @@
+{
+  "tests": [
+    {
+      "name": "src/app/logic/elements/helpers/elementBypassFilters.test.ts | getElementsToBypassFilter it should return the expected elementsToBypass when unreadFilter is [0] and marking elements as [read]",
+      "status": "PASSED"
+    },
+    {
+      "name": "src/app/logic/elements/helpers/elementBypassFilters.test.ts | getElementsToBypassFilter it should return the expected elementsToBypass when unreadFilter is [1] and marking elements as [unread]",
+      "status": "PASSED"
+    },
+    {
+      "name": "src/app/logic/elements/helpers/elementBypassFilters.test.ts | getElementsToBypassFilter it should return the expected elementsToBypass when unreadFilter is [0] and marking elements as [unread]",
+      "status": "PASSED"
+    },
+    {
+      "name": "src/app/logic/elements/helpers/elementBypassFilters.test.ts | getElementsToBypassFilter it should return the expected elementsToBypass when unreadFilter is [1] and marking elements as [read]",
+      "status": "PASSED"
+    },
+    {
+      "name": "src/app/logic/elements/helpers/elementBypassFilters.test.ts | getElementsToBypassFilter it should return the expected elementsToBypass when unreadFilter is [undefined] and marking elements as [read]",
+      "status": "PASSED"
+    },
+    {
+      "name": "src/app/logic/elements/helpers/elementBypassFilters.test.ts | getElementsToBypassFilter it should return the expected elementsToBypass when unreadFilter is [undefined] and marking elements as [unread]",
+      "status": "PASSED"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"tests": [{"name": "containers/payments/Bitcoin.test.tsx | should render", "status": "PASSED"}, {"name": "containers/payments/Bitcoin.test.tsx | should show loading during the initial fetching", "status": "PASSED"}, {"name": "containers/payments/Bitcoin.test.tsx | should check the token every 10 seconds", "status": "PASSED"}]}

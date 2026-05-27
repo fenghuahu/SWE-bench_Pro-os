@@ -1,0 +1,32 @@
+{
+  "tests": [
+    {
+      "name": "TestTruncatedTable",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestMakeTableWithTruncatedColumn/column2",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestMakeTableWithTruncatedColumn/column3",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestMakeTableWithTruncatedColumn/no_column_match",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestMakeTableWithTruncatedColumn",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestFullTable",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestHeadlessTable",
+      "status": "PASSED"
+    }
+  ]
+}

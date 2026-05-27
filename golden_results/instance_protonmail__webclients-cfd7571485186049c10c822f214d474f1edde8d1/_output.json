@@ -1,0 +1,1 @@
+{"tests": [{"name": "components/v2/addressesAutomplete/AddressesAutocomplete.helper.test.ts | splitBySeparator should omit separators present at the beginning and the end", "status": "PASSED"}, {"name": "components/v2/addressesAutomplete/AddressesAutocomplete.helper.test.ts | splitBySeparator should omit empty values", "status": "PASSED"}]}

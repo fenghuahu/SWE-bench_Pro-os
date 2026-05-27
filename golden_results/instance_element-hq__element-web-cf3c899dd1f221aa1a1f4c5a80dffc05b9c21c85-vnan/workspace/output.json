@@ -1,0 +1,384 @@
+{
+  "tests": [
+    {
+      "name": "test/audio/Playback-test.ts | Playback | initialises correctly",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/audio/Playback-test.ts | Playback | toggles playback on from stopped state",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/audio/Playback-test.ts | Playback | toggles playback to paused from playing state",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/audio/Playback-test.ts | Playback | stop playbacks",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/audio/Playback-test.ts | prepare() | decodes audio data when not greater than 5mb",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/audio/Playback-test.ts | prepare() | tries to decode ogg when decodeAudioData fails",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/audio/Playback-test.ts | prepare() | does not try to re-decode audio",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/elements/ProgressBar-test.tsx | <ProgressBar/> | works when animated",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/elements/ProgressBar-test.tsx | <ProgressBar/> | works when not animated",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/events/forward/getForwardableEvent-test.ts | getForwardableEvent() | returns the event for a room message",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/events/forward/getForwardableEvent-test.ts | getForwardableEvent() | returns null for a poll start event",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/events/forward/getForwardableEvent-test.ts | beacons | returns null for a beacon that is not live",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/events/forward/getForwardableEvent-test.ts | beacons | returns null for a live beacon that does not have a location",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/events/forward/getForwardableEvent-test.ts | beacons | returns the latest location event for a live beacon with location",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/device/clientInformation-test.ts | recordClientInformation() | saves client information without url for electron clients",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/device/clientInformation-test.ts | recordClientInformation() | saves client information with url for non-electron clients",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/device/clientInformation-test.ts | getDeviceClientInformation() | returns an empty object when no event exists for the device",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/device/clientInformation-test.ts | getDeviceClientInformation() | returns client information for the device",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/device/clientInformation-test.ts | getDeviceClientInformation() | excludes values with incorrect types",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/dm/createDmLocalRoom-test.ts | when rooms should be encrypted | should create an unencrypted room for 3PID targets",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/dm/createDmLocalRoom-test.ts | for MXID targets with encryption available | should create an encrypted room",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/dm/createDmLocalRoom-test.ts | for MXID targets with encryption unavailable | should create an unencrypted room",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/dm/createDmLocalRoom-test.ts | if rooms should not be encrypted | should create an unencrypted room",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/local-room-test.ts | doMaybeLocalRoomAction | should invoke the callback for a non-local room",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/local-room-test.ts | doMaybeLocalRoomAction | should invoke the callback with the new room ID for a created room",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/local-room-test.ts | for a local room | dispatch a local_room_event",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/local-room-test.ts | for a local room | should resolve the promise after invoking the callback",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/local-room-test.ts | for an immediate ready room | should invoke the callbacks, set the room state to created and return the actual room id",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/local-room-test.ts | for a room running into the create timeout | should invoke the callbacks, set the room state to created and return the actual room id",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/local-room-test.ts | for a room that is ready after a while | should invoke the callbacks, set the room state to created and return the actual room id",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/components/atoms/LiveBadge-test.tsx | LiveBadge | should render as expected with default props",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/components/atoms/LiveBadge-test.tsx | LiveBadge | should render in grey as expected",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/components/molecules/VoiceBroadcastRecordingBody-test.tsx | when rendering a live broadcast | should render with a red live badge",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/components/molecules/VoiceBroadcastRecordingBody-test.tsx | when rendering a paused broadcast | should render with a grey live badge",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/components/atoms/VoiceBroadcastHeader-test.tsx | when rendering a live broadcast header with broadcast info | should render the header with a red live badge",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/components/atoms/VoiceBroadcastHeader-test.tsx | when rendering a live (grey) broadcast header with broadcast info | should render the header with a grey live badge",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/components/atoms/VoiceBroadcastHeader-test.tsx | when rendering a non-live broadcast header | should render the header without a live badge",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/models/VoiceBroadcastPlayback-test.ts | and calling start | should have liveness grey",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/models/VoiceBroadcastPlayback-test.ts | and calling start | should be in buffering state",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/models/VoiceBroadcastPlayback-test.ts | and calling start | should have duration 0",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/models/VoiceBroadcastPlayback-test.ts | and calling start | should be at time 0",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/models/VoiceBroadcastPlayback-test.ts | and calling stop | should set the state to 2",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/models/VoiceBroadcastPlayback-test.ts | and calling pause | should set the state to 2",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/models/VoiceBroadcastPlayback-test.ts | and calling pause | should set the state to 0",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/models/VoiceBroadcastPlayback-test.ts | and receiving the first chunk | should set the state to 1",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/models/VoiceBroadcastPlayback-test.ts | and receiving the first chunk | should have liveness live",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/models/VoiceBroadcastPlayback-test.ts | and receiving the first chunk | should update the duration",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/models/VoiceBroadcastPlayback-test.ts | and receiving the first chunk | should play the first chunk",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/models/VoiceBroadcastPlayback-test.ts | when there is a resumed voice broadcast with some chunks | durationSeconds should have the length of the known chunks",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/models/VoiceBroadcastPlayback-test.ts | and an event with the same transaction Id occurs | durationSeconds should not change",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/models/VoiceBroadcastPlayback-test.ts | and calling start | should play the last chunk",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/models/VoiceBroadcastPlayback-test.ts | and the playback of the last chunk ended | should set the state to 3",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/models/VoiceBroadcastPlayback-test.ts | and the next chunk arrived | should set the state to 1",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/models/VoiceBroadcastPlayback-test.ts | and the next chunk arrived | should play the next chunk",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/models/VoiceBroadcastPlayback-test.ts | when there is a stopped voice broadcast | should expose the info event",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/models/VoiceBroadcastPlayback-test.ts | when there is a stopped voice broadcast | should set the state to 2",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/models/VoiceBroadcastPlayback-test.ts | and calling start | should set the state to 1",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/models/VoiceBroadcastPlayback-test.ts | and calling start | should play the chunks beginning with the first one",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/models/VoiceBroadcastPlayback-test.ts | and the chunk playback progresses | should update the time",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/models/VoiceBroadcastPlayback-test.ts | and skipping to the middle of the second chunk | should play the second chunk",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/models/VoiceBroadcastPlayback-test.ts | and skipping to the middle of the second chunk | should update the time",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/models/VoiceBroadcastPlayback-test.ts | and skipping to the start | should play the second chunk",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/models/VoiceBroadcastPlayback-test.ts | and skipping to the start | should update the time",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/models/VoiceBroadcastPlayback-test.ts | and the first chunk ends | should play until the end",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/models/VoiceBroadcastPlayback-test.ts | and calling pause | should set the state to 0",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/models/VoiceBroadcastPlayback-test.ts | and calling pause | should emit a 0 state changed event",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/models/VoiceBroadcastPlayback-test.ts | and calling stop | should set the state to 2",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/models/VoiceBroadcastPlayback-test.ts | and calling destroy | should call removeAllListeners",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/models/VoiceBroadcastPlayback-test.ts | and calling destroy | should call destroy on the playbacks",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/models/VoiceBroadcastPlayback-test.ts | and calling toggle for the first time | should set the state to 1",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/models/VoiceBroadcastPlayback-test.ts | and calling toggle a second time | should set the state to 0",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/models/VoiceBroadcastPlayback-test.ts | and calling toggle a third time | should set the state to 1",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/models/VoiceBroadcastPlayback-test.ts | and calling stop | should set the state to 2",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/models/VoiceBroadcastPlayback-test.ts | and calling toggle | should set the state to 1",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/models/VoiceBroadcastPlayback-test.ts | and calling toggle | should emit a 1 state changed event",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/components/molecules/VoiceBroadcastPlaybackBody-test.tsx | when rendering a buffering voice broadcast | should render as expected",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/components/molecules/VoiceBroadcastPlaybackBody-test.tsx | and clicking the play button | should toggle the recording",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/components/molecules/VoiceBroadcastPlaybackBody-test.tsx | and the length updated | should render as expected",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/components/molecules/VoiceBroadcastPlaybackBody-test.tsx | when rendering a 0/not-live broadcast | should render as expected",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/components/molecules/VoiceBroadcastPlaybackBody-test.tsx | when rendering a 1/live broadcast | should render as expected",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/components/molecules/VoiceBroadcastRecordingPip-test.tsx | when rendering a started recording | should render as expected",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/components/molecules/VoiceBroadcastRecordingPip-test.tsx | and clicking the pause button | should pause the recording",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/components/molecules/VoiceBroadcastRecordingPip-test.tsx | and clicking the stop button | should display the confirm end dialog",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/components/molecules/VoiceBroadcastRecordingPip-test.tsx | and confirming the dialog | should end the recording",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/components/molecules/VoiceBroadcastRecordingPip-test.tsx | when rendering a paused recording | should render as expected",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/voice-broadcast/components/molecules/VoiceBroadcastRecordingPip-test.tsx | and clicking the resume button | should resume the recording",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/ForwardDialog-test.tsx | ForwardDialog | shows a preview with us as the sender",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/ForwardDialog-test.tsx | ForwardDialog | filters the rooms",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/ForwardDialog-test.tsx | ForwardDialog | tracks message sending progress across multiple rooms",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/ForwardDialog-test.tsx | ForwardDialog | can render replies",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/ForwardDialog-test.tsx | ForwardDialog | disables buttons for rooms without send permissions",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/ForwardDialog-test.tsx | Location events | converts legacy location events to pin drop shares",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/ForwardDialog-test.tsx | Location events | removes personal information from static self location shares",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/ForwardDialog-test.tsx | Location events | forwards beacon location as a pin drop event",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/ForwardDialog-test.tsx | Location events | forwards pin drop event",
+      "status": "PASSED"
+    }
+  ]
+}

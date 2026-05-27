@@ -1,0 +1,908 @@
+{
+  "tests": [
+    {
+      "name": "test/components/views/elements/ProgressBar-test.tsx | <ProgressBar/> | works when animated",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/elements/ProgressBar-test.tsx | <ProgressBar/> | works when not animated",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/context_menus/EmbeddedPage-test.tsx | <EmbeddedPage /> | should translate _t strings",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/context_menus/EmbeddedPage-test.tsx | <EmbeddedPage /> | should show error if unable to load",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/context_menus/EmbeddedPage-test.tsx | <EmbeddedPage /> | should render nothing if no url given",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/rooms/ExtraTile-test.tsx | ExtraTile | renders",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/rooms/ExtraTile-test.tsx | ExtraTile | hides text when minimized",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/rooms/ExtraTile-test.tsx | ExtraTile | registers clicks",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/LegacyCallEventGrouper-test.ts | LegacyCallEventGrouper | detects a missed call",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/LegacyCallEventGrouper-test.ts | LegacyCallEventGrouper | detects an ended call",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/LegacyCallEventGrouper-test.ts | LegacyCallEventGrouper | detects call type",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/voip/LegacyCallView/LegacyCallViewButtons-test.tsx | LegacyCallViewButtons | should render the buttons",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/stores/room-list/algorithms/list-ordering/NaturalAlgorithm-test.ts | When sortAlgorithm is alphabetical | orders rooms by alpha",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/stores/room-list/algorithms/list-ordering/NaturalAlgorithm-test.ts | handleRoomUpdate | removes a room",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/stores/room-list/algorithms/list-ordering/NaturalAlgorithm-test.ts | handleRoomUpdate | warns when removing a room that is not indexed",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/stores/room-list/algorithms/list-ordering/NaturalAlgorithm-test.ts | handleRoomUpdate | adds a new room",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/stores/room-list/algorithms/list-ordering/NaturalAlgorithm-test.ts | handleRoomUpdate | adds a new muted room",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/stores/room-list/algorithms/list-ordering/NaturalAlgorithm-test.ts | handleRoomUpdate | ignores a mute change update",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/stores/room-list/algorithms/list-ordering/NaturalAlgorithm-test.ts | handleRoomUpdate | throws for an unhandled update cause",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/stores/room-list/algorithms/list-ordering/NaturalAlgorithm-test.ts | time and read receipt updates | handles when a room is not indexed",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/stores/room-list/algorithms/list-ordering/NaturalAlgorithm-test.ts | time and read receipt updates | re-sorts rooms when timeline updates",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/stores/room-list/algorithms/list-ordering/NaturalAlgorithm-test.ts | When sortAlgorithm is recent | orders rooms by recent with muted rooms to the bottom",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/stores/room-list/algorithms/list-ordering/NaturalAlgorithm-test.ts | handleRoomUpdate | removes a room",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/stores/room-list/algorithms/list-ordering/NaturalAlgorithm-test.ts | handleRoomUpdate | warns and returns without change when removing a room that is not indexed",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/stores/room-list/algorithms/list-ordering/NaturalAlgorithm-test.ts | handleRoomUpdate | adds a new room",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/stores/room-list/algorithms/list-ordering/NaturalAlgorithm-test.ts | handleRoomUpdate | does not re-sort on possible mute change when room did not change effective mutedness",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/stores/room-list/algorithms/list-ordering/NaturalAlgorithm-test.ts | handleRoomUpdate | re-sorts on a mute change",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/elements/AccessibleButton-test.tsx | <AccessibleButton /> | renders div with role button by default",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/elements/AccessibleButton-test.tsx | <AccessibleButton /> | renders a button element",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/elements/AccessibleButton-test.tsx | <AccessibleButton /> | renders with correct classes when button has kind",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/elements/AccessibleButton-test.tsx | <AccessibleButton /> | disables button correctly",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/elements/AccessibleButton-test.tsx | <AccessibleButton /> | calls onClick handler on button click",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/elements/AccessibleButton-test.tsx | <AccessibleButton /> | calls onClick handler on button mousedown when triggerOnMousedown is passed",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/elements/AccessibleButton-test.tsx | handling keyboard events | calls onClick handler on enter keydown",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/elements/AccessibleButton-test.tsx | handling keyboard events | calls onClick handler on space keyup",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/elements/AccessibleButton-test.tsx | handling keyboard events | calls onKeydown/onKeyUp handlers for keys other than space and enter",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/elements/AccessibleButton-test.tsx | handling keyboard events | does nothing on non space/enter key presses when no onKeydown/onKeyUp handlers provided",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/SessionLock-test.ts | SessionLock | A single instance starts up normally",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/SessionLock-test.ts | SessionLock | A second instance starts up normally when the first shut down cleanly",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/SessionLock-test.ts | SessionLock | A second instance starts up *eventually* when the first terminated uncleanly",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/SessionLock-test.ts | SessionLock | A second instance waits for the first to shut down",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/SessionLock-test.ts | SessionLock | If a third instance starts while we are waiting, we give up immediately",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/SessionLock-test.ts | SessionLock | If two new instances start concurrently, only one wins",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/AccessSecretStorageDialog-test.tsx | AccessSecretStorageDialog | Closes the dialog when the form is submitted with a valid key",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/AccessSecretStorageDialog-test.tsx | AccessSecretStorageDialog | Notifies the user if they input an invalid Security Key",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/AccessSecretStorageDialog-test.tsx | AccessSecretStorageDialog | Notifies the user if they input an invalid passphrase",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/messages/MBeaconBody-test.tsx | <MBeaconBody /> | renders stopped beacon UI for an explicitly stopped beacon",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/messages/MBeaconBody-test.tsx | <MBeaconBody /> | renders stopped beacon UI for an expired beacon",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/messages/MBeaconBody-test.tsx | <MBeaconBody /> | renders loading beacon UI for a beacon that has not started yet",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/messages/MBeaconBody-test.tsx | <MBeaconBody /> | does not open maximised map when on click when beacon is stopped",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/messages/MBeaconBody-test.tsx | <MBeaconBody /> | renders stopped UI when a beacon event is not the latest beacon for a user",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/messages/MBeaconBody-test.tsx | <MBeaconBody /> | renders stopped UI when a beacon event is replaced",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/messages/MBeaconBody-test.tsx | on liveness change | renders stopped UI when a beacon stops being live",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/messages/MBeaconBody-test.tsx | latestLocationState | renders a live beacon without a location correctly",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/messages/MBeaconBody-test.tsx | latestLocationState | does nothing on click when a beacon has no location",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/messages/MBeaconBody-test.tsx | latestLocationState | renders a live beacon with a location correctly",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/messages/MBeaconBody-test.tsx | latestLocationState | opens maximised map view on click when beacon has a live location",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/messages/MBeaconBody-test.tsx | latestLocationState | updates latest location",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/messages/MBeaconBody-test.tsx | redaction | does nothing when getRelationsForEvent is falsy",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/messages/MBeaconBody-test.tsx | redaction | cleans up redaction listener on unmount",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/messages/MBeaconBody-test.tsx | redaction | does nothing when beacon has no related locations",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/messages/MBeaconBody-test.tsx | redaction | redacts related locations on beacon redaction",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/messages/MBeaconBody-test.tsx | when map display is not configured | renders maps unavailable error for a live beacon with location",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/messages/MBeaconBody-test.tsx | when map display is not configured | renders stopped beacon UI for an explicitly stopped beacon",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/messages/MBeaconBody-test.tsx | when map display is not configured | renders stopped beacon UI for an expired beacon",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/messages/MBeaconBody-test.tsx | when map display is not configured | renders loading beacon UI for a beacon that has not started yet",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/messages/MBeaconBody-test.tsx | when map display is not configured | does not open maximised map when on click when beacon is stopped",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/messages/MBeaconBody-test.tsx | when map display is not configured | renders stopped UI when a beacon event is not the latest beacon for a user",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/messages/MBeaconBody-test.tsx | when map display is not configured | renders stopped UI when a beacon event is replaced",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/right_panel/VerificationPanel-test.tsx | 'Ready' phase (dialog mode) | should show a 'Start' button",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/right_panel/VerificationPanel-test.tsx | 'Ready' phase (dialog mode) | should show a QR code if the other side can scan and QR bytes are calculated",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/right_panel/VerificationPanel-test.tsx | 'Ready' phase (regular mode) | should show a 'Verify by emoji' button",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/right_panel/VerificationPanel-test.tsx | 'Ready' phase (regular mode) | should show a QR code if the other side can scan and QR bytes are calculated",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/right_panel/VerificationPanel-test.tsx | 'Verify by emoji' flow | shows a spinner initially",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/right_panel/VerificationPanel-test.tsx | 'Verify by emoji' flow | should show some emojis once keys are exchanged",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/right_panel/VerificationPanel-test.tsx | 'Verify own device' flow | should show 'Waiting for you to verify' after confirming",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/CreateRoomDialog-test.tsx | <CreateRoomDialog /> | should default to private room",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/CreateRoomDialog-test.tsx | <CreateRoomDialog /> | should use defaultName from props",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/CreateRoomDialog-test.tsx | for a private room | should use server .well-known default for encryption setting",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/CreateRoomDialog-test.tsx | for a private room | should use server .well-known force_disable for encryption setting",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/CreateRoomDialog-test.tsx | for a private room | should use defaultEncrypted prop",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/CreateRoomDialog-test.tsx | for a private room | should use defaultEncrypted prop when it is false",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/CreateRoomDialog-test.tsx | for a private room | should override defaultEncrypted when server .well-known forces disabled encryption",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/CreateRoomDialog-test.tsx | for a private room | should override defaultEncrypted when server forces enabled encryption",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/CreateRoomDialog-test.tsx | for a private room | should enable encryption toggle and disable field when server forces encryption",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/CreateRoomDialog-test.tsx | for a private room | should warn when trying to create a room with an invalid form",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/CreateRoomDialog-test.tsx | for a private room | should create a private room",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/CreateRoomDialog-test.tsx | when feature is disabled | should not have the option to create a knock room",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/CreateRoomDialog-test.tsx | when feature is enabled | should have a heading",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/CreateRoomDialog-test.tsx | when feature is enabled | should have a hint",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/CreateRoomDialog-test.tsx | when feature is enabled | should create a knock room with private visibility",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/CreateRoomDialog-test.tsx | when feature is enabled | should create a knock room with public visibility",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/CreateRoomDialog-test.tsx | for a public room | should set join rule to public defaultPublic is truthy",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/CreateRoomDialog-test.tsx | for a public room | should not create a public room without an alias",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/CreateRoomDialog-test.tsx | for a public room | should create a public room",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/ThreadPanel-test.tsx | Header | expect that All filter for ThreadPanelHeader properly renders Show: All threads",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/ThreadPanel-test.tsx | Header | expect that My filter for ThreadPanelHeader properly renders Show: My threads",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/ThreadPanel-test.tsx | Header | matches snapshot when no threads",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/ThreadPanel-test.tsx | Header | expect that ThreadPanelHeader properly opens a context menu when clicked on the button",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/ThreadPanel-test.tsx | Header | expect that ThreadPanelHeader has the correct option selected in the context menu",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/ThreadPanel-test.tsx | Header | sends an unthreaded read receipt when the Mark All Threads Read button is clicked",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/ThreadPanel-test.tsx | Header | doesn't send a receipt if no room is in context",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/ThreadPanel-test.tsx | Header | focuses the close button on FocusThreadsPanel dispatch",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/ThreadPanel-test.tsx | Filtering | correctly filters Thread List with multiple threads",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/ThreadPanel-test.tsx | Filtering | correctly filters Thread List with a single, unparticipated thread",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/InviteDialog-test.tsx | InviteDialog | should label with space name",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/InviteDialog-test.tsx | InviteDialog | should label with room name",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/InviteDialog-test.tsx | InviteDialog | should not suggest valid unknown MXIDs",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/InviteDialog-test.tsx | InviteDialog | should not suggest invalid MXIDs",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/InviteDialog-test.tsx | InviteDialog | should lookup inputs which look like email addresses",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/InviteDialog-test.tsx | InviteDialog | should lookup inputs which look like email addresses",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/InviteDialog-test.tsx | InviteDialog | should suggest e-mail even if lookup fails",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/InviteDialog-test.tsx | InviteDialog | should add pasted values",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/InviteDialog-test.tsx | InviteDialog | should support pasting one username that is not a mx id or email",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/InviteDialog-test.tsx | InviteDialog | should allow to invite multiple emails to a room",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/InviteDialog-test.tsx | InviteDialog | should not allow to invite more than one email to a DM",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/InviteDialog-test.tsx | InviteDialog | should not allow to invite a MXID and an email to a DM",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/InviteDialog-test.tsx | InviteDialog | should start a DM if the profile is available",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/InviteDialog-test.tsx | InviteDialog | should not allow pasting the same user multiple times",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/InviteDialog-test.tsx | InviteDialog | should add to selection on click of user tile",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/InviteDialog-test.tsx | InviteDialog | should not suggest users from other server when room has m.federate=false",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/InviteDialog-test.tsx | when encryption by default is disabled | should allow to invite more than one email to a DM",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/InviteDialog-test.tsx | when inviting a user with an unknown profile | should not start the DM",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/InviteDialog-test.tsx | when inviting a user with an unknown profile | should show the \u00bbinvite anyway\u00ab dialog if the profile is not available",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/InviteDialog-test.tsx | when clicking \u00bbStart DM anyway\u00ab | should start the DM",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/InviteDialog-test.tsx | when clicking \u00bbClose\u00ab | should not start the DM",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/InviteDialog-test.tsx | when inviting a user with an unknown profile and \u00bbpromptBeforeInviteUnknownUsers\u00ab setting = false | should not show the \u00bbinvite anyway\u00ab dialog",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/dialogs/InviteDialog-test.tsx | when inviting a user with an unknown profile and \u00bbpromptBeforeInviteUnknownUsers\u00ab setting = false | should start the DM directly",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/rooms/MessageComposer-test.tsx | MessageComposer | should render SendWysiwygComposer when enabled",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/rooms/MessageComposer-test.tsx | for a Room | Renders a SendMessageComposer and MessageComposerButtons by default",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/rooms/MessageComposer-test.tsx | for a Room | Does not render a SendMessageComposer or MessageComposerButtons when user has no permission",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/rooms/MessageComposer-test.tsx | for a Room | Does not render a SendMessageComposer or MessageComposerButtons when room is tombstoned",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/rooms/MessageComposer-test.tsx | for a Room | should not render the send button",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/rooms/MessageComposer-test.tsx | when receiving a \u00bbreply_to_event\u00ab | should call notifyTimelineHeightChanged",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/rooms/MessageComposer-test.tsx | when receiving a \u00bbreply_to_event\u00ab | should not call notifyTimelineHeightChanged",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/rooms/MessageComposer-test.tsx | when MessageComposerInput.showStickersButton = true | shouldtrue display the button",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/rooms/MessageComposer-test.tsx | and setting MessageComposerInput.showStickersButton to false | shouldnot display the button",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/rooms/MessageComposer-test.tsx | when MessageComposerInput.showStickersButton = false | shouldnot display the button",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/rooms/MessageComposer-test.tsx | and setting MessageComposerInput.showStickersButton to true | shouldtrue display the button",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/rooms/MessageComposer-test.tsx | when MessageComposerInput.showPollsButton = true | shouldtrue display the button",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/rooms/MessageComposer-test.tsx | and setting MessageComposerInput.showPollsButton to false | shouldnot display the button",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/rooms/MessageComposer-test.tsx | when MessageComposerInput.showPollsButton = false | shouldnot display the button",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/rooms/MessageComposer-test.tsx | and setting MessageComposerInput.showPollsButton to true | shouldtrue display the button",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/rooms/MessageComposer-test.tsx | when feature_voice_broadcast = true | shouldtrue display the button",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/rooms/MessageComposer-test.tsx | and setting feature_voice_broadcast to false | shouldnot display the button",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/rooms/MessageComposer-test.tsx | when feature_voice_broadcast = false | shouldnot display the button",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/rooms/MessageComposer-test.tsx | and setting feature_voice_broadcast to true | shouldtrue display the button",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/rooms/MessageComposer-test.tsx | when a message has been entered | should render the send button",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/rooms/MessageComposer-test.tsx | when a non-resize event occurred in UIStore | should still display the sticker picker",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/rooms/MessageComposer-test.tsx | when a resize to narrow event occurred in UIStore | should close the menu",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/rooms/MessageComposer-test.tsx | when a resize to narrow event occurred in UIStore | should not show the attachment button",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/rooms/MessageComposer-test.tsx | when a resize to narrow event occurred in UIStore | should close the sticker picker",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/rooms/MessageComposer-test.tsx | when a resize to non-narrow event occurred in UIStore | should close the menu",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/rooms/MessageComposer-test.tsx | when a resize to non-narrow event occurred in UIStore | should show the attachment button",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/rooms/MessageComposer-test.tsx | when a resize to non-narrow event occurred in UIStore | should close the sticker picker",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/rooms/MessageComposer-test.tsx | when not replying to an event | should pass the expected placeholder to SendMessageComposer",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/rooms/MessageComposer-test.tsx | when not replying to an event | and an e2e status it should pass the expected placeholder to SendMessageComposer",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/rooms/MessageComposer-test.tsx | without encryption | should pass the expected placeholder to SendMessageComposer",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/rooms/MessageComposer-test.tsx | with encryption | should pass the expected placeholder to SendMessageComposer",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/rooms/MessageComposer-test.tsx | with a non-thread relation | should pass the expected placeholder to SendMessageComposer",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/rooms/MessageComposer-test.tsx | that is a thread | should pass the expected placeholder to SendMessageComposer",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/rooms/MessageComposer-test.tsx | with encryption | should pass the expected placeholder to SendMessageComposer",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/rooms/MessageComposer-test.tsx | when clicking start a voice message | should try to start a voice message",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/rooms/MessageComposer-test.tsx | when recording a voice broadcast and trying to start a voice message | should not start a voice message and display the info dialog",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/rooms/MessageComposer-test.tsx | when there is a stopped voice broadcast recording and trying to start a voice message | should try to start a voice message and should not display the info dialog",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/views/rooms/MessageComposer-test.tsx | for a LocalRoom | should not show the stickers button",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | <MatrixChat /> | should render spinner while app is loading",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | <MatrixChat /> | should fire to focus the message composer",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | <MatrixChat /> | should fire to focus the threads panel",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | when query params have a OIDC params | should fail when query params do not include valid code and state",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | when query params have a OIDC params | should make correct request to complete authorization",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | when query params have a OIDC params | should look up userId using access token",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | when query params have a OIDC params | should log error and return to welcome page when userId lookup fails",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | when query params have a OIDC params | should call onTokenLoginCompleted",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | when login fails | should log and return to welcome page with correct error when login state is not found",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | when login fails | should log and return to welcome page",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | when login fails | should not clear storage",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | when login fails | should not store clientId or issuer",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | when login succeeds | should persist login credentials",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | when login succeeds | should store clientId and issuer in session storage",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | when login succeeds | should set logged in and start MatrixClient",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | when login succeeds | should persist device language when available",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | when login succeeds | should not persist device language when not available",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | with an existing session | should render welcome page after login",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | onAction() | should open user device settings",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | for a room | should launch a confirmation modal",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | for a room | should warn when room has only one joined member",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | for a room | should warn when room is not public",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | for a room | should do nothing on cancel",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | for a room | should leave room and dispatch after leave action",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | for a space | should launch a confirmation modal",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | for a space | should warn when space is not public",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | logout | should hangup all legacy calls",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | logout | should cleanup broadcasts",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | logout | should disconnect all calls",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | logout | should logout of posthog",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | logout | should destroy pickle key",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | without delegated auth | should call /logout",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | without delegated auth | should warn and do post-logout cleanup anyway when logout fails",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | without delegated auth | should do post-logout cleanup",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | with a soft-logged-out session | should show the soft-logout page",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | login via key/pass | should render login page",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | post login setup | should go straight to logged in view when crypto is not enabled",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | post login setup | should go straight to logged in view when user does not have cross signing keys and server does not support cross signing",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | post login setup | should show complete security screen when user has cross signing setup",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | post login setup | should setup e2e when server supports cross signing",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | when server supports cross signing and user does not have cross signing setup | should go to setup e2e screen",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | when encryption is force disabled | should go straight to logged in view when user is not in any encrypted rooms",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | when encryption is force disabled | should go to setup e2e screen when user is in encrypted rooms",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | when query params have a loginToken | should show an error dialog when no homeserver is found in local storage",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | when query params have a loginToken | should attempt token login",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | when query params have a loginToken | should call onTokenLoginCompleted",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | when login fails | should show a dialog",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | when login fails | should not clear storage",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | when login succeeds | should clear storage",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | when login succeeds | should persist login credentials",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | when login succeeds | should set fresh login flag in session storage",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | when login succeeds | should override hsUrl in creds when login response wellKnown differs from config",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | when login succeeds | should continue to post login setup when no session is found in local storage",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | automatic SSO selection | should automatically setup and redirect to SSO login",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | automatic SSO selection | should automatically setup and redirect to CAS login",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | Multi-tab lockout | waits for other tab to stop during startup",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | shows the lockout page when a second tab opens | after a session is restored",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | shows the lockout page when a second tab opens | while we were waiting for the lock ourselves",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | shows the lockout page when a second tab opens | while we are checking the sync store",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/components/structures/MatrixChat-test.tsx | shows the lockout page when a second tab opens | during crypto init",
+      "status": "PASSED"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "tests": [
+    {
+      "name": "src/app/store/_shares/useShareActions.test.ts | useShareActions migrateShares",
+      "status": "PASSED"
+    },
+    {
+      "name": "src/app/store/_shares/useShareActions.test.ts | useShareActions migrateShares with 120 shares",
+      "status": "PASSED"
+    },
+    {
+      "name": "src/app/store/_shares/useShareActions.test.ts | useShareActions stop migration when server respond 404 for unmigrated endpoint",
+      "status": "PASSED"
+    },
+    {
+      "name": "src/app/store/_shares/useShareActions.test.ts | useShareActions stop migration when server respond 404 for migrate post endpoint",
+      "status": "PASSED"
+    },
+    {
+      "name": "src/app/store/_shares/useShareActions.test.ts | useShareActions should send non-decryptable shares to api",
+      "status": "PASSED"
+    }
+  ]
+}

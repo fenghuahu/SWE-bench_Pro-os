@@ -1,0 +1,36 @@
+{
+  "tests": [
+    {
+      "name": "containers/payments/RenewToggle.test.tsx | should render",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/payments/RenewToggle.test.tsx | should be checked when RenewState is Active",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/payments/RenewToggle.test.tsx | should be unchecked when RenewState is Disabled",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/payments/RenewToggle.test.tsx | should be unchecked when RenewState is DisableAutopay",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/payments/RenewToggle.test.tsx | should show modal when user disables auto renew",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/payments/RenewToggle.test.tsx | should not send the request if user clicked Keep auto-pay/Cancel",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/payments/RenewToggle.test.tsx | should disable the renew if user clicks Disable auto-pay",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/payments/RenewToggle.test.tsx | should directly send the API request when user enables auto renew",
+      "status": "PASSED"
+    }
+  ]
+}

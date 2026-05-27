@@ -1,0 +1,228 @@
+{
+  "tests": [
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | getSampleCSV matches snapshot",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | getSampleCSV allows custom user array",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | multipleAddresses defaults to false",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | when false uses EmailAddress header",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | when false uses only the first email address provided",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | when true uses EmailAddresses header",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | when true adds all email addresses provided",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | includeStorage defaults to false",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | when false TotalStorage item is not present",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | when true TotalStorage item is present",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | includeVpnAccess defaults to false",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | when false VPNAccess item is not present",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | when true VPNAccess item is present",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | includePrivateSubUser defaults to false",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | when false PrivateSubUser item is not present",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | when true PrivateSubUser item is present",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | errors throws error if no files are passed",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | errors throws error if file is > 10MB",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | errors does not throw error if file is <= 10MB",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | errors throws error if there are > 750 rows",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | errors does not throw error if there are <= 750 rows",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | errors throws error if the EmailAddress field is not defined",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | errors throws error if the Password field is not defined",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | errors throws error if a row contains too few fields",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | errors throws error if a row contains too many fields",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | parsing parses the sample CSV with no errors",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | parsing trims whitespace",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | id equals the row number",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | displayName returns no errors if display name is a string",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | displayName defaults to first address if DisplayName is missing",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | displayName casts to a string",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | emailAddresses adds error if no email addresses are defined",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | emailAddresses returns no errors if emailAddresses is a string",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | emailAddresses is considered to be defined if set to falsy 0 value",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | emailAddresses casts to a string",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | when false parses first email address",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | when true throws error if the EmailAddresses field is not defined",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | when true parses a list of email addresses",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | when true trims whitespace",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | password adds error if no password is defined",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | password returns no errors if password is a string",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | password does not throw PASSWORD_REQUIRED error if set to falsy 0 value",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | password casts to a string",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | includeStorage defaults includeStorage to false",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | when false always returns default total storage of 0",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | when true returns no errors if set to a valid number",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | when true uses default if value is not a valid number",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | when true defaults totalStorage to 0",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | when true allows decimal values",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | when false always sets vpnAccess to false",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | when true returns no errors if set to 0",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | when true returns no errors if set to 1",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | when true defaults vpnAccess to false",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | privateSubUser defaults to false",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | when false always sets privateSubUser to false",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/members/multipleUserCreation/csv.test.ts | when true defaults privateSubUser to false",
+      "status": "PASSED"
+    }
+  ]
+}

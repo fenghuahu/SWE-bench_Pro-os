@@ -1,0 +1,372 @@
+{
+  "tests": [
+    {
+      "name": "TestClientAPI",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestParseProxyHostString",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestWebProxyHostPort",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestApplyProxySettings",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestApplyProxySettings",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestApplyProxySettings",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestApplyProxySettings",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestApplyProxySettings",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestNewClient_UseKeyPrincipals",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestParseSearchKeywords",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestParseSearchKeywords_SpaceDelimiter",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestVirtualPathNames",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestNewInsecureWebClientHTTPProxy",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestNewInsecureWebClientNoProxy",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestNewClientWithPoolHTTPProxy",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestNewClientWithPoolNoProxy",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestAddKey",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestLoadKey",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestHostCertVerification",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestHostCertVerification",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestHostCertVerification",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestHostCertVerification",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestHostCertVerification",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestHostCertVerification",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestHostKeyVerification",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestDefaultHostPromptFunc",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestDefaultHostPromptFunc",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestDefaultHostPromptFunc",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestDefaultHostPromptFunc",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestLocalKeyAgent_AddDatabaseKey",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestLocalKeyAgent_AddDatabaseKey",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestLocalKeyAgent_AddDatabaseKey",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestListKeys",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestKeyCRUD",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestDeleteAll",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestKnownHosts",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestCheckKey",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestProxySSHConfig",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestSaveGetTrustedCerts",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestAddKey_withoutSSHCert",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestConfigDirNotDeleted",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestMemLocalKeyStore",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestMatchesWildcard",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestParseKnownHost",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestIsOldHostsEntry",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestCanPruneOldHostsEntry",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestPruneOldHostKeys",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestEmptyPlay",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestStop",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestPlayPause",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestEndPlaybackWhilePlaying",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestEndPlaybackWhilePaused",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestPlainHttpFallback",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestPlainHttpFallback",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestPlainHttpFallback",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestPlainHttpFallback",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestPlainHttpFallback",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestTeleportClient_Login_local",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestTeleportClient_Login_local",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestTeleportClient_Login_local",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestTeleportClient_Login_local",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestTeleportClient_Login_local",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestTeleportClient_Login_local",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestParseProxyHostString",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestParseSearchKeywords_SpaceDelimiter",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestParseSearchKeywords_SpaceDelimiter",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestParseSearchKeywords_SpaceDelimiter",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestVirtualPathNames",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestVirtualPathNames",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestVirtualPathNames",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestVirtualPathNames",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestParseSearchKeywords",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestWebProxyHostPort",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestParseProxyHostString",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestWebProxyHostPort",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestParseProxyHostString",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestWebProxyHostPort",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestParseProxyHostString",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestParseProxyHostString",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestWebProxyHostPort",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestParseProxyHostString",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestVirtualPathNames",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestParseProxyHostString",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestParseSearchKeywords",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestParseProxyHostString",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestVirtualPathNames",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestParseSearchKeywords",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestVirtualPathNames",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestParseProxyHostString",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestParseSearchKeywords",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestParseProxyHostString",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestParseProxyHostString",
+      "status": "PASSED"
+    }
+  ]
+}

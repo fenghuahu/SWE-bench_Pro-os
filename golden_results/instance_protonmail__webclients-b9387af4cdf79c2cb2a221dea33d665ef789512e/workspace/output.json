@@ -1,0 +1,68 @@
+{
+  "tests": [
+    {
+      "name": "src/app/store/_downloads/DownloadProvider/useDownloadMetrics.test.ts | getErrorCategory should return server_error for unreachable error",
+      "status": "PASSED"
+    },
+    {
+      "name": "src/app/store/_downloads/DownloadProvider/useDownloadMetrics.test.ts | getErrorCategory should return server_error for timeout error",
+      "status": "PASSED"
+    },
+    {
+      "name": "src/app/store/_downloads/DownloadProvider/useDownloadMetrics.test.ts | getErrorCategory should return network_error for offline error",
+      "status": "PASSED"
+    },
+    {
+      "name": "src/app/store/_downloads/DownloadProvider/useDownloadMetrics.test.ts | getErrorCategory should return network_error for network error",
+      "status": "PASSED"
+    },
+    {
+      "name": "src/app/store/_downloads/DownloadProvider/useDownloadMetrics.test.ts | getErrorCategory should return network_error for NetworkError state",
+      "status": "PASSED"
+    },
+    {
+      "name": "src/app/store/_downloads/DownloadProvider/useDownloadMetrics.test.ts | getErrorCategory should return rate_limited for rate limited error",
+      "status": "PASSED"
+    },
+    {
+      "name": "src/app/store/_downloads/DownloadProvider/useDownloadMetrics.test.ts | getErrorCategory should return 4xx for 4xx error",
+      "status": "PASSED"
+    },
+    {
+      "name": "src/app/store/_downloads/DownloadProvider/useDownloadMetrics.test.ts | getErrorCategory should return 5xx for 5xx error",
+      "status": "PASSED"
+    },
+    {
+      "name": "src/app/store/_downloads/DownloadProvider/useDownloadMetrics.test.ts | getErrorCategory should return unknown for unknown error",
+      "status": "PASSED"
+    },
+    {
+      "name": "src/app/store/_downloads/DownloadProvider/useDownloadMetrics.test.ts | useDownloadMetrics should observe downloads and update metrics for successful downloads",
+      "status": "PASSED"
+    },
+    {
+      "name": "src/app/store/_downloads/DownloadProvider/useDownloadMetrics.test.ts | useDownloadMetrics should observe downloads and update metrics for failed downloads",
+      "status": "PASSED"
+    },
+    {
+      "name": "src/app/store/_downloads/DownloadProvider/useDownloadMetrics.test.ts | useDownloadMetrics should observe downloads and update metrics correctly for retried downloads",
+      "status": "PASSED"
+    },
+    {
+      "name": "src/app/store/_downloads/DownloadProvider/useDownloadMetrics.test.ts | useDownloadMetrics should not process the same download twice",
+      "status": "PASSED"
+    },
+    {
+      "name": "src/app/store/_downloads/DownloadProvider/useDownloadMetrics.test.ts | useDownloadMetrics should not handle multiple LinkDownload in a download",
+      "status": "PASSED"
+    },
+    {
+      "name": "src/app/store/_downloads/DownloadProvider/useDownloadMetrics.test.ts | useDownloadMetrics should handle different error states",
+      "status": "PASSED"
+    },
+    {
+      "name": "src/app/store/_downloads/DownloadProvider/useDownloadMetrics.test.ts | useDownloadMetrics should only report failed users every 5min",
+      "status": "PASSED"
+    }
+  ]
+}

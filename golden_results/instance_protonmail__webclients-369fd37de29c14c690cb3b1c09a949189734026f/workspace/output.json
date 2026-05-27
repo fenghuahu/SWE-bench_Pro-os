@@ -1,0 +1,88 @@
+{
+  "tests": [
+    {
+      "name": "components/country/CountrySelect.helpers.test.ts | should group countries options by their starting letters",
+      "status": "PASSED"
+    },
+    {
+      "name": "components/country/CountrySelect.helpers.test.ts | should create dropdown options split by dividers",
+      "status": "PASSED"
+    },
+    {
+      "name": "components/country/CountrySelect.helpers.test.ts | should return expected dropdown options",
+      "status": "PASSED"
+    },
+    {
+      "name": "components/country/CountrySelect.helpers.test.ts | should return dropdown options with pre-selected options",
+      "status": "PASSED"
+    },
+    {
+      "name": "components/country/CountrySelect.helpers.test.ts | should return dropdown options with pre-selected options and divider text",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/calendar/holidaysCalendarModal/tests/HolidaysCalendarModal.test.tsx | should pre-select the default holidays calendar based on time zone",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/calendar/holidaysCalendarModal/tests/HolidaysCalendarModal.test.tsx | should pre-select the default holidays calendar based on time zone and user language",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/calendar/holidaysCalendarModal/tests/HolidaysCalendarModal.test.tsx | should pre-select the default holidays calendar based on time zone and first language",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/calendar/holidaysCalendarModal/tests/HolidaysCalendarModal.test.tsx | should not pre-select a default holidays calendar when no corresponding time zone is found",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/calendar/holidaysCalendarModal/tests/HolidaysCalendarModal.test.tsx | should not pre-select the default calendar if the user already added it",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/calendar/holidaysCalendarModal/tests/HolidaysCalendarModal.test.tsx | should display an error message when selecting a country of an already added holidays calendar",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/calendar/holidaysCalendarModal/tests/HolidaysCalendarModal.test.tsx | should pre-select all fields in modal",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/calendar/holidaysCalendarModal/tests/HolidaysCalendarModal.test.tsx | should display a message when user wants to change country to an already subscribed calendar",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/calendar/settings/CalendarsSettingsSection.test.tsx | allows the user to create both personal and other calendars if under the limit",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/calendar/settings/CalendarsSettingsSection.test.tsx | displays the limit reached message in both \"My calendars\" and \"Other calendars\" section when the user reaches the calendar limit with personal owned calendars",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/calendar/settings/CalendarsSettingsSection.test.tsx | displays the limit reached message only in \"Other calendars\" section when the user reached the calendar limit with shared and subscribed calendars (only possible for pre-plans-migration users), and allows creation of owned personal calendars",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/calendar/settings/CalendarsSettingsSection.test.tsx | prevents user from creating MAX_CALENDARS_FREE other calendars by displaying limit reached message",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/calendar/settings/CalendarsSettingsSection.test.tsx | prevents user without active addresses from creating personal or other calendars",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/calendar/settings/CalendarsSettingsSection.test.tsx | prevents delinquent user from creating personal or other calendars",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/calendar/settings/CalendarsSettingsSection.test.tsx | prevents user from creating MAX_CALENDARS_PAID other calendars by display limit reached message",
+      "status": "PASSED"
+    },
+    {
+      "name": "containers/calendar/settings/CalendarsSettingsSection.test.tsx | in their respective sections",
+      "status": "PASSED"
+    }
+  ]
+}

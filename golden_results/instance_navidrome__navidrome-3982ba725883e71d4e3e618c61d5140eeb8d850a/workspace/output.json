@@ -1,0 +1,12 @@
+{
+  "tests": [
+    {
+      "name": "TestDB",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestPersistence",
+      "status": "PASSED"
+    }
+  ]
+}

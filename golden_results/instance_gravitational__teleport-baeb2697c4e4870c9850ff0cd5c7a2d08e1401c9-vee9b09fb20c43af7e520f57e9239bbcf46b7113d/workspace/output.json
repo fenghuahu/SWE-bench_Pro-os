@@ -1,0 +1,136 @@
+{
+  "tests": [
+    {
+      "name": "TestManager/software",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestManager/fake_gcp_kms",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestManager/fake_aws_kms",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestManager",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestGCPKMSKeystore/key_pending_forever",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestGCPKMSKeystore/deleted_externally/ssh",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestGCPKMSKeystore/deleted_externally/tls",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestGCPKMSKeystore/deleted_externally/jwt",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestGCPKMSKeystore/deleted_externally",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestGCPKMSKeystore/key_pending_temporarily/ssh",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestGCPKMSKeystore/key_pending_temporarily/tls",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestGCPKMSKeystore/key_pending_temporarily/jwt",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestGCPKMSKeystore/key_pending_temporarily",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestGCPKMSKeystore/key_enabled/ssh",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestGCPKMSKeystore/key_enabled/tls",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestGCPKMSKeystore/key_enabled/jwt",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestGCPKMSKeystore/key_enabled",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestGCPKMSKeystore",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestBackends/software",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestBackends/fake_gcp_kms",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestBackends/fake_aws_kms",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestBackends/software_deleteUnusedKeys",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestBackends/fake_gcp_kms_deleteUnusedKeys",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestBackends/fake_aws_kms_deleteUnusedKeys",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestBackends",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestAWSKMS_DeleteUnusedKeys",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestAWSKMS_RetryWhilePending",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestAWSKMS_WrongAccount",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestGCPKMSDeleteUnusedKeys/active_and_inactive",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestGCPKMSDeleteUnusedKeys/inactive_key_from_other_host",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestGCPKMSDeleteUnusedKeys/active_key_from_other_host",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestGCPKMSDeleteUnusedKeys/keys_in_other_keyring",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestGCPKMSDeleteUnusedKeys",
+      "status": "PASSED"
+    }
+  ]
+}

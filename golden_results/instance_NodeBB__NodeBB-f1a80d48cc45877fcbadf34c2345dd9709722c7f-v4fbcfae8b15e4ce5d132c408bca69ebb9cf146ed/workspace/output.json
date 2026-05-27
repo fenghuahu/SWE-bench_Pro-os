@@ -1,0 +1,88 @@
+{
+  "tests": [
+    {
+      "name": "test/template-helpers.js | helpers should return false if item doesn't exist",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/template-helpers.js | helpers should return false if route is /users and user does not have view:users privilege",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/template-helpers.js | helpers should return false if route is /tags and user does not have view:tags privilege",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/template-helpers.js | helpers should return false if route is /groups and user does not have view:groups privilege",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/template-helpers.js | helpers should stringify object",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/template-helpers.js | helpers should escape html",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/template-helpers.js | helpers should return empty string if category is falsy",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/template-helpers.js | helpers should generate category background",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/template-helpers.js | helpers should return empty string if category has no children",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/template-helpers.js | helpers should generate html for children",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/template-helpers.js | helpers should generate topic class",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/template-helpers.js | helpers should show leave button if isMember and group is not administrators",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/template-helpers.js | helpers should show pending button if isPending and group is not administrators",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/template-helpers.js | helpers should show reject invite button if isInvited",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/template-helpers.js | helpers should show join button if join requests are not disabled and group is not administrators",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/template-helpers.js | helpers should show nothing if group is administrators ",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/template-helpers.js | helpers should spawn privilege states",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/template-helpers.js | helpers should render thumb as topic image",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/template-helpers.js | helpers should render user picture as topic image",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/template-helpers.js | helpers should render digest avatar",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/template-helpers.js | helpers shoud render user agent/browser icons",
+      "status": "PASSED"
+    }
+  ]
+}

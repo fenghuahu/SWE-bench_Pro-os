@@ -1,0 +1,172 @@
+{
+  "tests": [
+    {
+      "name": "TestInterpolate",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestInterpolate/mapped_traits",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestInterpolate/mapped_traits_with_email.local",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestInterpolate/missed_traits",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestInterpolate/traits_with_prefix_and_suffix",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestInterpolate/error_in_mapping_traits",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestInterpolate/literal_expression",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestMatchers",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestMatchers/regexp_matcher_positive",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestMatchers/regexp_matcher_negative",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestMatchers/not_matcher",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestMatchers/prefix/suffix_matcher_positive",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestMatchers/prefix/suffix_matcher_negative",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestMatch",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestMatch/no_curly_bracket_prefix",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestMatch/no_curly_bracket_suffix",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestMatch/unknown_function",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestMatch/bad_regexp",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestMatch/unknown_namespace",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestMatch/unsupported_namespace",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestMatch/unsupported_variable_syntax",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestMatch/string_literal",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestMatch/wildcard",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestMatch/raw_regexp",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestMatch/regexp.match_call",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestMatch/regexp.not_match_call",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestVariable",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestVariable/no_curly_bracket_prefix",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestVariable/invalid_syntax",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestVariable/invalid_variable_syntax",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestVariable/invalid_dot_syntax",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestVariable/empty_variable",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestVariable/no_curly_bracket_suffix",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestVariable/too_many_levels_of_nesting_in_the_variable",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestVariable/regexp_function_call_not_allowed",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestVariable/valid_with_brackets",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestVariable/string_literal",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestVariable/external_with_no_brackets",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestVariable/internal_with_no_brackets",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestVariable/internal_with_spaces_removed",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestVariable/variable_with_prefix_and_suffix",
+      "status": "PASSED"
+    },
+    {
+      "name": "TestVariable/variable_with_local_function",
+      "status": "PASSED"
+    }
+  ]
+}

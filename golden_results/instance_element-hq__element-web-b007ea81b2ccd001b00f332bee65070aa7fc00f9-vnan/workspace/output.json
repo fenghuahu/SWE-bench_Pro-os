@@ -1,0 +1,136 @@
+{
+  "tests": [
+    {
+      "name": "test/utils/arrays-test.ts | arrayFastResample | should downsample",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/arrays-test.ts | arrayFastResample | should upsample",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/arrays-test.ts | arrayFastResample | should maintain sample",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/arrays-test.ts | arraySmoothingResample | should downsample",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/arrays-test.ts | arraySmoothingResample | should upsample",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/arrays-test.ts | arraySmoothingResample | should maintain sample",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/arrays-test.ts | arrayRescale | should rescale",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/arrays-test.ts | arrayTrimFill | should shrink arrays",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/arrays-test.ts | arrayTrimFill | should expand arrays",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/arrays-test.ts | arrayTrimFill | should keep arrays the same",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/arrays-test.ts | arraySeed | should create an array of given length",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/arrays-test.ts | arraySeed | should maintain pointers",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/arrays-test.ts | arrayFastClone | should break pointer reference on source array",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/arrays-test.ts | arrayHasOrderChange | should flag true on B ordering difference",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/arrays-test.ts | arrayHasOrderChange | should flag false on no ordering difference",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/arrays-test.ts | arrayHasOrderChange | should flag true on A length > B length",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/arrays-test.ts | arrayHasOrderChange | should flag true on A length < B length",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/arrays-test.ts | arrayHasDiff | should flag true on A length > B length",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/arrays-test.ts | arrayHasDiff | should flag true on A length < B length",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/arrays-test.ts | arrayHasDiff | should flag true on element differences",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/arrays-test.ts | arrayHasDiff | should flag false if same but order different",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/arrays-test.ts | arrayHasDiff | should flag false if same",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/arrays-test.ts | arrayDiff | should see added from A->B",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/arrays-test.ts | arrayDiff | should see removed from A->B",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/arrays-test.ts | arrayDiff | should see added and removed in the same set",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/arrays-test.ts | arrayUnion | should return a union",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/arrays-test.ts | arrayUnion | should return an empty array on no matches",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/arrays-test.ts | arrayMerge | should merge 3 arrays with deduplication",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/arrays-test.ts | arrayMerge | should deduplicate a single array",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/arrays-test.ts | ArrayUtil | should maintain the pointer to the given array",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/arrays-test.ts | ArrayUtil | should group appropriately",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/arrays-test.ts | GroupedArray | should maintain the pointer to the given map",
+      "status": "PASSED"
+    },
+    {
+      "name": "test/utils/arrays-test.ts | GroupedArray | should ordering by the provided key order",
+      "status": "PASSED"
+    }
+  ]
+}
